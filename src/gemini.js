@@ -1,6 +1,9 @@
 
 import { GoogleGenerativeAI } from "@google/generative-ai";
-let apiKey = process.env.API_KEY;
+const apiKey = import.meta.env.API_KEY;
+if (!apiKey) {
+  console.error("Missing VITE_API_KEY in e:\\first app\\first\\.env");
+}
 const genAI = new GoogleGenerativeAI(apiKey);
 
 const model = genAI.getGenerativeModel({
