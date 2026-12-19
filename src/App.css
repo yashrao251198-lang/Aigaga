@@ -1,0 +1,99 @@
+.main{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+    padding: 10px 20px 24px;
+    gap: 10px;
+}
+#Aigaga{
+    height: 55vh;
+}
+span{
+    background: linear-gradient(to right, rgb(228, 156, 212) , rgb(161, 164, 158));
+    font-size:2vmax;
+    background-clip:text;
+    color:transparent;
+}
+button{
+   width: 180px; 
+   height: 40px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 20px;
+   font-size: 20px;
+   border-radius: 20px;
+   border: none;
+   background-color: rgba(52, 164, 177, 0.915);
+   box-shadow: 2px 2px 50px rgba(98, 164, 190, 0.915);
+   cursor: pointer;
+}
+.response{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+#speak{
+    width: 100px;
+}
+#aigif{
+    width: 280px;
+    max-width: 80vw;
+    height: 100px;
+    object-fit: cover;
+}
+p{
+    font-size: 1.5vmax;
+    color: white;
+}
+.answer-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-top: 6px;
+}
+.remove-btn{
+    width: auto;
+    height: auto;
+    padding: 6px 14px;
+    gap: 6px;
+    font-size: 0.85rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    box-shadow: none;
+    transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+.remove-btn:hover{
+    background: rgba(255, 255, 255, 0.16);
+    border-color: rgba(255, 255, 255, 0.45);
+    color: white;
+}
+.ai-answer{
+    max-width: 700px;
+    text-align: center;
+    color: white;
+    font-size: 1.3vmax;
+    line-height: 1.5;
+    padding: 8px 16px;
+}
+.open-link{
+    color: #5eead4;
+    font-size: 0.95rem;
+    text-decoration: underline;
+    cursor: pointer;
+}
+.main.speaking-active{
+    cursor: pointer;
+}
+.stop-hint{
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.55);
+}
