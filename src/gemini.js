@@ -1,8 +1,8 @@
 
 import { GoogleGenerativeAI } from "@google/generative-ai";
-const apiKey = import.meta.env.API_KEY;
+const apiKey = import.meta.env.VITE_API_KEY;
 if (!apiKey) {
-  console.error("Missing VITE_API_KEY in e:\\first app\\first\\.env");
+  console.error("Missing VITE_API_KEY environment variable");
 }
 const genAI = new GoogleGenerativeAI(apiKey);
 
@@ -21,6 +21,11 @@ const generationConfig = {
 };
 
 async function run(prompt) {
+  if (!apiKey) {
+    throw new Error(
+      "Missing VITE_API_KEY. Set VITE_API_KEY in .env (local) or your host's Environment Variables."
+    );
+  }
   const now = new Date();
   const currentDateTime = now.toLocaleString(undefined, {
     weekday: "long",
